@@ -282,34 +282,3 @@ h3{
     border: 3px solid #d5caff;
     box-shadow: 0 10px 30px rgba(91, 60, 196, 0.12);     
 }
-.project-container {
-    display: flex;
-    flex-direction: row;
-    justify-content:space-between;
-    align-items:stretch;
-    gap: 25px;
-    flex-wrap: wrap;
-}
-
-.project-card {
-    flex:1;
-    min-width:220px;
-    background: white;
-    padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-    transition: 0.3s;
-}
-
-.project-card:hover {
-    transform: translateY(-8px);
-}
-
-.project-card a {
-    text-decoration: none;
-    color: #25213b;
-}
-
-.project-card a:hover {
-    color: #6c63ff;
-}
